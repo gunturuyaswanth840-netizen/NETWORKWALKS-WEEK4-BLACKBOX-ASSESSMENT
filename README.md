@@ -1,5 +1,4 @@
-# NETWORKWALKS-WEEK4-BLACKBOX-ASSESSMENT
-Educational Black Box Security Assessment – NetworkWalks Week 4
+
 # NetworkWalks – Week 4 Black Box Security Assessment
 
 ## Project Overview
