@@ -49,3 +49,11 @@ Patient records, passwords, employee information, shareholder details and confid
 
 ## Disclaimer
 Educational security assessment documentation. Findings are based on the evidence collected during the assessment.
+
+## Screenshots
+
+### M1 – Reconnaissance
+![Reconnaissance and theHarvester](Screenshot_2026-12-05_23-12-31%20(copy%201).png)
+
+### M3 – Metadata Analysis
+![ExifTool Metadata Analysis](Screenshot%202026-12-07%20124807.png)
